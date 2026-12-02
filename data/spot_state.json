@@ -3,20 +3,20 @@
     "id": "newcastle",
     "name": "纽卡斯尔动力煤(国际现货)",
     "unit": "美元/吨",
-    "value": 154.75,
+    "value": 155.3,
     "evidence": "纽卡斯尔动力煤(国际现货)自动取数（Trading Economics）",
     "source": "Trading Economics",
-    "published": "2026-12-01T13:49+08:00",
+    "published": "2026-12-02T10:38+08:00",
     "link": "https://tradingeconomics.com/commodity/coal"
   },
   "eu_power": {
     "id": "eu_power",
     "name": "德国日前现货电价(EPEX)",
     "unit": "欧元/兆瓦时",
-    "value": 185.97,
-    "evidence": "德国日前现货电价(EPEX)近24小时日前均值 186.0（最新小时 242.7，近288小时均值 209.9）",
+    "value": 186.14,
+    "evidence": "德国日前现货电价(EPEX)近24小时日前均值 186.1（最新小时 170.0，近288小时均值 221.1）",
     "source": "energy-charts/SMARD",
-    "published": "2026-12-01T13:49+08:00",
+    "published": "2026-12-02T10:38+08:00",
     "link": "https://api.energy-charts.info/price"
   },
   "qhd5500": {
@@ -24,9 +24,9 @@
     "name": "秦皇岛/环渤海动力煤现货 Q5500",
     "unit": "元/吨",
     "value": 1016.0,
-    "evidence": "CCTD环渤海现货5500 1016 元/吨（11-30，环比 0.1%）",
+    "evidence": "CCTD环渤海现货5500 1016 元/吨（12-01，环比 0.0%）",
     "source": "CCTD中国煤炭市场网",
-    "published": "2026-11-30T12:00",
+    "published": "2026-12-01T12:00",
     "link": "https://www.cctd.com.cn/"
   },
   "cctd_mix5500": {
@@ -37,6 +37,16 @@
     "evidence": "CCTD综合交易5500 778 元/吨（11-27，环比 -0.13%）",
     "source": "CCTD中国煤炭市场网",
     "published": "2026-11-27T12:00",
+    "link": "https://www.cctd.com.cn/"
+  },
+  "cctd_term5500": {
+    "id": "cctd_term5500",
+    "name": "CCTD年度长协价 5500",
+    "unit": "元/吨",
+    "value": 728.0,
+    "evidence": "CCTD年度长协5500 728 元/吨（12-01，环比 0.14%）",
+    "source": "CCTD中国煤炭市场网",
+    "published": "2026-12-01T12:00",
     "link": "https://www.cctd.com.cn/"
   }
 }
