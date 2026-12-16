@@ -3,20 +3,20 @@
     "id": "newcastle",
     "name": "纽卡斯尔动力煤(国际现货)",
     "unit": "美元/吨",
-    "value": 160.35,
+    "value": 160.65,
     "evidence": "纽卡斯尔动力煤(国际现货)自动取数（Trading Economics）",
     "source": "Trading Economics",
-    "published": "2026-12-15T20:02+08:00",
+    "published": "2026-12-16T13:59+08:00",
     "link": "https://tradingeconomics.com/commodity/coal"
   },
   "eu_power": {
     "id": "eu_power",
     "name": "德国日前现货电价(EPEX)",
     "unit": "欧元/兆瓦时",
-    "value": 177.33,
-    "evidence": "德国日前现货电价(EPEX)近24小时日前均值 177.3（最新小时 168.3，近288小时均值 172.4）",
+    "value": 127.51,
+    "evidence": "德国日前现货电价(EPEX)近24小时日前均值 127.5（最新小时 157.0，近288小时均值 170.5）",
     "source": "energy-charts/SMARD",
-    "published": "2026-12-15T20:02+08:00",
+    "published": "2026-12-16T13:59+08:00",
     "link": "https://api.energy-charts.info/price"
   },
   "qhd5500": {
