@@ -1,37 +1,37 @@
 {
-  "run_time": "2026-12-16T13:58+08:00",
-  "run_no": 285,
+  "run_time": "2026-12-17T01:16+08:00",
+  "run_no": 286,
   "temperature": {
     "oil": {
       "name": "原油",
-      "score": 19.0,
+      "score": 17.0,
       "label": "强烈看涨",
-      "pos": 5,
-      "neg": 0
+      "pos": 6,
+      "neg": 1
     },
     "gas": {
       "name": "天然气",
-      "score": 24.0,
+      "score": 23.0,
       "label": "强烈看涨",
-      "pos": 5,
-      "neg": 0
+      "pos": 6,
+      "neg": 1
     },
     "coal": {
       "name": "煤炭",
-      "score": 17.0,
+      "score": 16.0,
       "label": "强烈看涨",
-      "pos": 5,
-      "neg": 0
+      "pos": 6,
+      "neg": 1
     },
     "power": {
       "name": "电力",
       "score": 21.0,
       "label": "强烈看涨",
-      "pos": 5,
+      "pos": 6,
       "neg": 0
     }
   },
-  "new_events": 83,
+  "new_events": 82,
   "errors": [
     "feed:The Guardian Energy HTTPError"
   ],
