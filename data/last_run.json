@@ -1,37 +1,37 @@
 {
-  "run_time": "2026-12-20T05:21+08:00",
-  "run_no": 298,
+  "run_time": "2026-12-20T13:05+08:00",
+  "run_no": 299,
   "temperature": {
     "oil": {
       "name": "原油",
-      "score": 17.0,
+      "score": 21.0,
       "label": "强烈看涨",
       "pos": 6,
       "neg": 0
     },
     "gas": {
       "name": "天然气",
-      "score": 12.0,
+      "score": 14.0,
       "label": "强烈看涨",
-      "pos": 5,
+      "pos": 6,
       "neg": 0
     },
     "coal": {
       "name": "煤炭",
-      "score": 9.0,
+      "score": 11.0,
       "label": "偏强",
-      "pos": 5,
+      "pos": 6,
       "neg": 0
     },
     "power": {
       "name": "电力",
-      "score": 9.0,
+      "score": 11.0,
       "label": "偏强",
-      "pos": 5,
+      "pos": 6,
       "neg": 0
     }
   },
-  "new_events": 17,
+  "new_events": 22,
   "errors": [
     "feed:EIA Today in Energy HTTPError",
     "feed:The Guardian Energy HTTPError"
