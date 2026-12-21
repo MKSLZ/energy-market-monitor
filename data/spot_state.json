@@ -6,17 +6,17 @@
     "value": 161.05,
     "evidence": "纽卡斯尔动力煤(国际现货)自动取数（Trading Economics）",
     "source": "Trading Economics",
-    "published": "2026-12-21T18:41+08:00",
+    "published": "2026-12-22T05:06+08:00",
     "link": "https://tradingeconomics.com/commodity/coal"
   },
   "eu_power": {
     "id": "eu_power",
     "name": "德国日前现货电价(EPEX)",
     "unit": "欧元/兆瓦时",
-    "value": 209.38,
-    "evidence": "德国日前现货电价(EPEX)近24小时日前均值 209.4（最新小时 210.9，近288小时均值 163.8）",
+    "value": 212.38,
+    "evidence": "德国日前现货电价(EPEX)近24小时日前均值 212.4（最新小时 183.8，近288小时均值 170.1）",
     "source": "energy-charts/SMARD",
-    "published": "2026-12-21T18:41+08:00",
+    "published": "2026-12-22T05:06+08:00",
     "link": "https://api.energy-charts.info/price"
   },
   "qhd5500": {
