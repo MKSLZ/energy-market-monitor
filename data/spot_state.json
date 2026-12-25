@@ -3,10 +3,10 @@
     "id": "newcastle",
     "name": "纽卡斯尔动力煤(国际现货)",
     "unit": "美元/吨",
-    "value": 157.05,
+    "value": 157.25,
     "evidence": "纽卡斯尔动力煤(国际现货)自动取数（Trading Economics）",
     "source": "Trading Economics",
-    "published": "2026-12-25T02:48+08:00",
+    "published": "2026-12-25T09:23+08:00",
     "link": "https://tradingeconomics.com/commodity/coal"
   },
   "eu_power": {
