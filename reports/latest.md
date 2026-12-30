@@ -1,15 +1,15 @@
-# 能源电力市场监控日报（第 329 期）
+# 能源电力市场监控日报（第 330 期）
 
-> 生成时间：2026-12-30 07:41（北京/UTC+8）　|　监控周期：每 3 小时　|　本3h新增：44 条、命中 8 主题　|　近24h事件：100 条、命中 10 主题
+> 生成时间：2026-12-30 14:34（北京/UTC+8）　|　监控周期：每 3 小时　|　本3h新增：45 条、命中 5 主题　|　近24h事件：97 条、命中 5 主题
 
 ## 一、四品种影响速览（主分=近24h市场态势，末列=本3h边际）
 
 | 品种 | 方向信号 | 24h态势分 | 近24h利多/利空 | 本3h边际 | 核心驱动（Top） |
 |---|---|---|---|---|---|
-| 原油 | ▲▲ 强烈看涨 | 15.0 | 9 / 1 | ▲ +15 | 中东地缘冲突升级 / 霍尔木兹等能源通道受阻 |
-| 天然气 | ▲▲ 强烈看涨 | 19.0 | 10 / 1 | ▲ +19 | 中东地缘冲突升级 / 霍尔木兹等能源通道受阻 |
-| 煤炭 | ▲▲ 强烈看涨 | 13.0 | 10 / 1 | ▲ +13 | 中东地缘冲突升级 / 霍尔木兹等能源通道受阻 |
-| 电力 | ▲▲ 强烈看涨 | 15.0 | 9 / 0 | ▲ +15 | 中东地缘冲突升级 / 霍尔木兹等能源通道受阻 |
+| 原油 | ▲▲ 强烈看涨 | 19.0 | 6 / 0 | ▲ +19 | 中东地缘冲突升级 / 霍尔木兹等能源通道受阻 |
+| 天然气 | ▲▲ 强烈看涨 | 20.0 | 6 / 0 | ▲ +20 | 中东地缘冲突升级 / 霍尔木兹等能源通道受阻 |
+| 煤炭 | ▲▲ 强烈看涨 | 14.0 | 6 / 0 | ▲ +14 | 中东地缘冲突升级 / 霍尔木兹等能源通道受阻 |
+| 电力 | ▲▲ 强烈看涨 | 15.0 | 5 / 0 | ▲ +15 | 中东地缘冲突升级 / 霍尔木兹等能源通道受阻 |
 
 > 24h态势分=Σ(主题权重×历史影响强度×方向)，同一因子只计一次，基于近24小时滚动事件，反映当前市场压力与集中度；本3h边际仅计最新3小时新增。均非价格预测点位。
 
@@ -19,10 +19,10 @@
 
 | 品种 | 最新价 | 日涨跌 | 单位 | 数据源 | 时间 |
 |---|---|---|---|---|---|
-| WTI原油(近月期货) | 78.66 | -0.34% | 美元/桶 | CNBC | 2026-12-29T18:31:02.000-0500 |
-| Brent原油(近月期货) | 88.9 | -1.39% | 美元/桶 | CNBC | 2026-12-30T00:00:00.000+0100 |
-| NYMEX天然气(Henry Hub) | 3.08 | +0.00% | 美元/百万英热 | CNBC | 2026-12-29T00:00:00.000-0500 |
-| 美元指数 | 106.806 | +0.00% | 点 | CNBC | 2026-12-29 |
+| WTI原油(近月期货) | 77.94 | -1.25% | 美元/桶 | CNBC | 2026-12-30T01:24:15.000-0500 |
+| Brent原油(近月期货) | 88.08 | -1.44% | 美元/桶 | CNBC | 2026-12-30T07:24:18.000+0100 |
+| NYMEX天然气(Henry Hub) | 3.08 | +0.00% | 美元/百万英热 | CNBC | 2026-12-30T00:00:00.000-0500 |
+| 美元指数 | 106.778 | -0.03% | 点 | CNBC | 2026-12-30T01:34:20.000-0500 |
 
 ### 2.2 区域现货参考（新闻文本自动提取）
 
@@ -31,93 +31,86 @@
 | 秦皇岛/环渤海动力煤现货 Q5500 | 1126.0 | 元/吨 | CCTD中国煤炭市场网：CCTD环渤海现货5500 1126 元/吨（12-29，环比 0. | 2026-12-29T12:00 |
 | CCTD秦皇岛综合交易价 5500K | 794.0 | 元/吨 | CCTD中国煤炭市场网：CCTD综合交易5500 794 元/吨（12-25，环比 1.15 | 2026-12-25T12:00 |
 | CCTD年度长协价 5500 | 728.0 | 元/吨 | CCTD中国煤炭市场网：CCTD年度长协5500 728 元/吨（12-01，环比 0.14 | 2026-12-01T12:00 |
-| 纽卡斯尔动力煤(国际现货) | 158.35 | 美元/吨 | Trading Economics：纽卡斯尔动力煤(国际现货)自动取数（Trading Economic | 2026-12-30T07:43 |
+| 纽卡斯尔动力煤(国际现货) | 158.2 | 美元/吨 | Trading Economics：纽卡斯尔动力煤(国际现货)自动取数（Trading Economic | 2026-12-30T14:35 |
 
 ## 三、近24小时重大事件（按影响因子分组，**[NEW·3h]** 为本3小时新增）
 
-### 3.1 中东地缘冲突升级 / 霍尔木兹等能源通道受阻　【地缘政治｜近24h对商品利多 8 条 / 利空 0 条，其中本3h新增 6】
-- ▲ **[NEW·3h]** [Analysts Question Cuba's Threat to U.S. Oil and LNG Exports](https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html) — OilPrice.com，2026-12-30T06:00
-- ▲ **[NEW·3h]** [Wars Cost Energy Importers $680 Billion in Extra Fuel Costs](https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html) — OilPrice.com，2026-12-30T05:00
-- ▲ **[NEW·3h]** [Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City](https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html) — OilPrice.com，2026-12-30T04:39
-- ▲ **[NEW·3h]** [Brent Steady at $90 Amid Strait of Hormuz Tensions](https://news.google.com/rss/articles/CBMikgFBVV95cUxOaEhnYWpjY091NzNJX2FLdVhBWmNSS2xWRGFKN0c2YUJOOGZkUC0tSGVkekZDVWFtRUFGMy1PQzdSSFAtMWpKOXlUQllYOTliN0xSTXVUNkpaVnFtdnJERHVRT0pwWFBES0c1amVPa2tLNmJEUEZzREc5bDg1Qlp0NzJlNWdxUERJRzRNOS1EMW9vdw?oc=5) — Briefs Finance，2026-12-30T02:30
-- ▲ **[NEW·3h]** [Fresh Hormuz tanker attacks fail to lift oil prices](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOUhrRDZmYWlGTFNUT0I3Y3ljUVhBLWNLN3NWekZqR0ZSSjhGZlFzT1F5YmFrODRFUHdkMURUaTh4X01iNmdwMHo1NnpzMktKUkV1UzdtLV9tSmd0SmpwVi00RWFrUTdOSlo1VVk0Yzc2N0pRVnFoVlN0X1AzRE83SXpYU0ZPRzJCV05JLWp4ekdoSE1ZSHJ0M2JaVUVfNzTSAawBQVVfeXFMUE12X0xPVHowakJyY2c2U0JmU1Q5dlhSQll5VVpJcFlrUGRQNzlqZ2ZmZTdidEtCc2Jya0NNejFVLXgyQ2haS3pCRnpVcXVfNUhHWWQyQjk0OTY0clRWd2NES1kza2RteW9QNHZyNlpORmM0UUJrTDhIdTh3bFlwdDUyZGJMM0NqU0FPMTlXOWF4bGxxWXNhSGF1eWlEYm5iVmpCeUdZaXBjWUt6TA?oc=5) — Baird Maritime，2026-12-30T02:11
-- ▲ **[NEW·3h]** [Oil Price Forecast: WTI +0.1% at $79.98, Brent -0.1% at $90.07; $86.70 and $95 Targets on Hormuz Risk](https://news.google.com/rss/articles/CBMirwFBVV95cUxNS18yNW5WclNoREhlU3N3elg2bmdZWkVzaXQyUnFqdE82TjJjWDlMN2ZtdFJMMjBfWFNucnljajZXT25lOEVPb1RST3BrRkk1SGQ3MXhDcEpGVktlQzRrOFBiQ1NRX1MtN1Q4RUV2OUNEWllXeWt4YzFaYXc0alpGNThMbFNDR0xZaDZvRTU0akxpZjVHOXQtYlBYU1ByNUljU1BWV18telNJUWMtcklR?oc=5) — TradingNEWS，2026-12-30T01:38
+### 3.1 中东地缘冲突升级 / 霍尔木兹等能源通道受阻　【地缘政治｜近24h对商品利多 4 条 / 利空 0 条，其中本3h新增 4】
+- ▲ **[NEW·3h]** [Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html) — OilPrice.com，2026-12-30T14:00
+- ▲ **[NEW·3h]** [霍尔木兹海峡商船遇袭不断，海湾石油出口却仍维持至战前八成以上-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzTExQaU5LcEVZTnhsX0tuMlB0a09yeXBiMzVHNHJMalFwUVdQVkFZanA3XzlET3ZpTWdwNU12LVRxaWJDb0pXSjROd0M1eVk?oc=5) — 金十数据，2026-12-30T11:39
+- ▲ **[NEW·3h]** [胡塞武装宣称袭击沙特能源设施 发警告促撤离红海7大港口](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSlJzSEo3RHZzR2s2VUdIcGJVa3NFVzVVa2FuZEJqcnYzUWxSbXFtSzBlWEUtT1JRTVBsazBjSWtpcGtKeGw3ek9QRnZzTE1wZTA5YUE0UHRaOWl4QUhvVHA0RjlRc0dSRER2VTk3amwtUHVhRDZHdlJENEdxSDgwT1ZQX3N3VVlBb09FY2YxNFFzR2E4RjV0VVhkSGFuVE1DZWNFdUNuVUMzNnUyVEtTWWoybUVKSGs2NGI1RmlMaVJSeGxnRGJpTllqVmlUbUFjc1lPZXdiMmRqRVFCcmU4Snp0TQ?oc=5) — 澳洲，2026-12-30T11:35
+- ▲ **[NEW·3h]** [Oil Prices Today: Brent Slips Below $90 Despite Hormuz Tensions, US Crude Stockpiles Surge](https://news.google.com/rss/articles/CBMiigJBVV95cUxPOVFySmpNSGx6Y0RfRnJyR093bFZ6aWU5a2V3aW1rRFpQWjI0WEQ4OHpnOUhNQjA5NGg3RFY1d0ZscmVIMG9IaUZEa1plZkRmQkxzc0N4VjJnejhhN1RkWWcwdDdVbGR6UjcyRm5zQ3lNR2VwVGF2T0NUOC1VVmtFczlONTZTb1R1YW1RTExlRUMweUtOMV9TTHJYMVVpTnJuMXpCOEZiX2pRRjNLUWlSN29KU2tNcW1hbXJYWF9QVzVTWGNOb29Ib2tENk9qT3k2WkV0N1NZc1pocmJqbjkwNVBNQm1LekxUSlE0T1VEOE9zVnVKam1HRVJyQlhvTzBvS09NblRGSEhTZ9IBkgJBVV95cUxOSEVtMGlKYmZwMG5LTXZpYlc3YlhvT3hwYy04NnRtcWlPLU1BcTF2Y0N6UDE2UGNBWUdRLUpzajg1YndndlZuUUtYbTQ5R2JXbWdCX1NoOGJGX2VkSU0zSGphWlJ3UEtsbUxPODF0X25oTnNKZTNobFU0YWJmc2RGaDBzRkFkdktyU205SE90QUtqSVE2a2lpY0ptenJTYzF2ZEstM1dhblBQT1NkVGktTU9hM3NPeTJvaGhtbEVQSUNOVEpDM1E2XzFOeGZUaXgzM2xadkxtbFVaVmVtanUxUjljeHlTbEtqWUtjVjFZeUpHYVFMaGJxcDRldFdWZ1hCOVRWMHFwQlpBeXRJNFRSWFN3?oc=5) — NDTV Profit，2026-12-30T08:30
 
-### 3.2 欧洲储气偏低 / LNG现货争夺 / 冬季供应担忧　【供给端｜近24h对商品利多 1 条 / 利空 0 条，其中本3h新增 1】
-- ▲ **[NEW·3h]** [欧洲储气率降至64% 俄LNG禁令与美气产能谁先到位](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DODBWUXlmQUdkSzNrVzkxY1BRTkp2NnVnVHFRZ3hGV05LdzdoeEFUNEVVSTk3aUwzTkJ4LVl1NnBFcWJ4MUZLSXVXak9wU0VLS3pNUm9aZGtKRHJIVUtMag?oc=5) — 同花顺财经，2026-12-30T06:27
+### 3.2 寒潮 / 极端低温 / 提前入冬　【天气与需求｜近24h对商品利多 1 条 / 利空 0 条，其中本3h新增 1】
+- ▲ **[NEW·3h]** [US Winter Storm Knocks Out Power to Over 700,000 Customers](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGprRzA5ZmpicmRIQi0wUlJ4ZWVyV2ZCOUtRLWd6c2RucFFuQ0pLQ2FHVHpnRXNWNW1rY1BvZDlqbFhha2dnbGFnTDVIU0QwTEVFVkFJZm5BcWhINzBYNi1RcUFtcElETTVOaF9OQWMzcHVZRXViajRPdWFaeUtQU3BvNHJRQ2ZQWUY5RHZCWkJTazIzTGxDS1dzMHo4VlpybEN6MTJ4TEk2TWVWOEdDbWw1SVVBOUxKamc?oc=5) — WEEX，2026-12-30T13:24
 
-### 3.3 美联储紧缩/美元走强（反向：降息弱美元）　【宏观金融｜近24h对商品利多 0 条 / 利空 1 条，其中本3h新增 1】
-- ▼ **[NEW·3h]** [Oil Prices Reverse Gains As US Dollar Strengthens, Brent Under $90](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmlmUkY0V0Y1eU81bHZvbXN5NW1MNmxKRzlHLU9FbmhNeF9mbFdSYzRWajFxMnhGbWpLNENzaWV1N096bzZScWlPUWlfclJrUmhLWks2MGo4YzUza0xjc3QwWDhEd1ZBeENwdDE0NkZQR1hheWZwMkJJYkw0ZU1KSVUtcjJ1M1dMOXlSWVIzV0dkZzBUT29kU1lqUmJFalg1UzNBSVBvUk5nZU1WRkpXMg?oc=5) — Forbes Middle East，2026-12-30T04:49
-
-### 3.4 红海/关键航道航运扰动与运费上涨　【地缘政治｜近24h对商品利多 1 条 / 利空 0 条，其中本3h新增 1】
-- ▲ **[NEW·3h]** [Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City](https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html) — OilPrice.com，2026-12-30T04:39
+### 3.3 红海/关键航道航运扰动与运费上涨　【地缘政治｜近24h对商品利多 1 条 / 利空 0 条，其中本3h新增 1】
+- ▲ **[NEW·3h]** [胡塞武装宣称袭击沙特能源设施 发警告促撤离红海7大港口](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSlJzSEo3RHZzR2s2VUdIcGJVa3NFVzVVa2FuZEJqcnYzUWxSbXFtSzBlWEUtT1JRTVBsazBjSWtpcGtKeGw3ek9QRnZzTE1wZTA5YUE0UHRaOWl4QUhvVHA0RjlRc0dSRER2VTk3amwtUHVhRDZHdlJENEdxSDgwT1ZQX3N3VVlBb09FY2YxNFFzR2E4RjV0VVhkSGFuVE1DZWNFdUNuVUMzNnUyVEtTWWoybUVKSGs2NGI1RmlMaVJSeGxnRGJpTllqVmlUbUFjc1lPZXdiMmRqRVFCcmU4Snp0TQ?oc=5) — 澳洲，2026-12-30T11:35
 
 <details><summary>本3小时其他新增资讯（点击展开）</summary>
 
-- [古巴事件扰动有限，油价快速回归基本面主线](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1BUZWV3cGN1SWVOQ3hDU2ZucDR4ZmZkbjEtWlByZnZiZkpqRTVmM2ZUX2tiT2JRdnpUNmdmckNvZ0k3SGloYl9EczZDMGZITXhYb0NTTlZybWxmS2VkRklxNFc1dmN0SHdvbXU2cEd1ZmNzeXhRaVZwYWlaQ3FYWW1ScGdNaC00?oc=5) — 搜狐网，2026-12-30T07:20
-- [地缘冲突推高航运费！油轮利润有望翻倍 多股获融资加仓(名单)](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wRWk0OVdGSWZ6NHdNUlMwMjF5X05zUG5xV3RkZXlTeXkwWjItMFZybHJGcHlhY3BNbnBGTDFqaDJnQUctU0FYMEJvS1BmbzFONExZdmR3Z2YwTExKZXBISQ?oc=5) — 东方财富，2026-12-30T07:17
-- [Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play](https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html) — OilPrice.com，2026-12-30T07:00
-- [Oil prices dip despite Gulf tanker attacks](https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5) — Reuters，2026-12-30T06:33
-- [欧洲储气率降至64% 俄LNG禁令与美气产能谁先到位](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DODBWUXlmQUdkSzNrVzkxY1BRTkp2NnVnVHFRZ3hGV05LdzdoeEFUNEVVSTk3aUwzTkJ4LVl1NnBFcWJ4MUZLSXVXak9wU0VLS3pNUm9aZGtKRHJIVUtMag?oc=5) — 同花顺财经，2026-12-30T06:27
-- [API Sees US Crude Inventories Surging](https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html) — OilPrice.com，2026-12-30T06:19
-- [国际油价29日下跌](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3RER5SUdjNTdKUk5Ia3ZEcVBuSVY1VnVNd3NHRUxxVTRUSExNNUo3RGIzdi1xdEE1c1V3X211NE5rMzFRbzRRajIxX2FHb1pmaXpjd3FNVkxsQQ?oc=5) — 上观，2026-12-30T06:18
-- [HH $2.99 -13.3% (3.6σ) | 9 others](https://news.google.com/rss/articles/CBMiekFVX3lxTFBya1FpY2dzLTVwRnVvbXFPa2haa1Q1dXhDN2N3aXIyVmE5VmpnbVo4WldRSzNJd2ZoWlh0VnNiUjhtSXNjemtrTWVDWkpWMmozWU4yZU0xOHQ5ekNNYWtVV3pBZlFKNU8xWGlnX3NVMlpjeDFnVUw4SUZR?oc=5) — Buttondown，2026-12-30T06:16
-- [Analysts Question Cuba's Threat to U.S. Oil and LNG Exports](https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html) — OilPrice.com，2026-12-30T06:00
-- [Virginia Power Outages — 149,086 Without Power](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ibHVaVERIdWpweUg0RWEyZFYwZ19EX21NdmZlRzlMQW9YWXlRaGxHRUs0dGpPQW5hQzJQbzBRUkw2QkJ2ZllNUlJQYnpVN0x1SmdYSVdNUFkzaTY0?oc=5) — Electric Choice，2026-12-30T05:44
+- [Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html) — OilPrice.com，2026-12-30T14:00
+- [Electricity prices in Latvia reach a four-year high – what is driving the increase?](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeExJd3FHbmRTV2YxRkYwdUVzOWowX05Xc3ptX1RvYkNhRGJNNk0zRHFpMEtiNnN6TEQ2dGpzVEEyQTMydHMxSzRCNlJiUkxtZ291eFdEZG8xamppXzNZTlIyYUhHQ19xekhCSkVPQ01GYzc4SDFYblRMT1FLQmJBVXRReFRsVG1JU01jejd0eG5rLXVWMkdTRGJsRU5uV0Z0cEdmd1dCWjZnQjhUM21idVRTNEV5dw?oc=5) — Baltic News Network，2026-12-30T13:53
+- [美股期指、国际油价、国际金银、比特币，集体直线拉升](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qWFNQWFFKQk56VHRtS1JWQTZZWmg3T1ZKeVIzcmZuMGlyemJtemhLb09vNEc3b1dBWmkzYmlKeDFhTU1RajRjZzFucFQ2MGlnSXZodGtVS0k3WnRsZjloWA?oc=5) — 东方财富，2026-12-30T13:52
+- [US Winter Storm Knocks Out Power to Over 700,000 Customers](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGprRzA5ZmpicmRIQi0wUlJ4ZWVyV2ZCOUtRLWd6c2RucFFuQ0pLQ2FHVHpnRXNWNW1rY1BvZDlqbFhha2dnbGFnTDVIU0QwTEVFVkFJZm5BcWhINzBYNi1RcUFtcElETTVOaF9OQWMzcHVZRXViajRPdWFaeUtQU3BvNHJRQ2ZQWUY5RHZCWkJTazIzTGxDS1dzMHo4VlpybEN6MTJ4TEk2TWVWOEdDbWw1SVVBOUxKamc?oc=5) — WEEX，2026-12-30T13:24
+- [Energy crisis 2.0: European steelmakers are once again fighting to save the industry](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSDlDWVRxa2tZSFhNT0xaTjRSMlcwUFNRaDhIcmtmV21ka1BmZzI4bkhkZi1SX2ZfbzU0QmFIQjlULWtNNk56UjlVLUdSSTBUeEFBZU0yU082SXktUG02THNxc19oQzFZMjNzbmpfTDY1Zi02R0V3SHpNa1UxV1RCdnlJV3ZMUE5OT2hkSEp4TFV4QjFlMGtIMmhzT3p4VkZGaDhhbkl0TVhJR0UxcmFNQTlR0gG3AUFVX3lxTE05bmlwamluODV6SGhtV2pFZ1dQWkxHQS01Z1JoNW5sY1VZWUxDYVNsTUxETi1kUnFXWHdJVUp2UjBFTEQtOVZOcVdFQzBuTkVpZGhVWW9hSVc2eUFVMXVGdlNkdTJ2Nzl3dkxzQU1FSWdjdXpzb0lkb1ZRZzBDUXAwLXZoemtFNjlyYUJNSDFqR1ZBdTBzNHY5d2RaZmRVbTlha19rTnFwY0ZhQUJfNUFhdnFBU3NWOA?oc=5) — GMK Center，2026-12-30T13:00
+- [布伦特原油失守86美元/桶_股市直击](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnMktycHd3enU5aEpJWlFzX1A4SUQyNXR3WC10emwtb1gyNTRHVUJ0VTZ0N3FnT09Zd2FoRi1ENE1xNjdxVnRtVGpJZ0JyU1gySWxMWjVUdUxWTUc5aFd4QUp3?oc=5) — 证券之星，2026-12-30T12:26
+- [首华燃气：上述专项资金与公司天然气产量、专项资金的规模等众多因素有关_公司新闻](https://news.google.com/rss/articles/CBMiYkFVX3lxTE83RjhVanRXWGdvVUpRa3B6UEJfdjA2Y1I3WHpZdVlEa2VHc29vZVNRWUw2ejQ3U2R0c01XSW9fUFVKcTAyMzdpZWNKSGowMC0xMDUweWlZbzJuWXNLZC1uOHd3?oc=5) — 证券之星，2026-12-30T12:00
+- [霍尔木兹海峡商船遇袭不断，海湾石油出口却仍维持至战前八成以上-市场参考](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzTExQaU5LcEVZTnhsX0tuMlB0a09yeXBiMzVHNHJMalFwUVdQVkFZanA3XzlET3ZpTWdwNU12LVRxaWJDb0pXSjROd0M1eVk?oc=5) — 金十数据，2026-12-30T11:39
+- [胡塞武装宣称袭击沙特能源设施 发警告促撤离红海7大港口](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSlJzSEo3RHZzR2s2VUdIcGJVa3NFVzVVa2FuZEJqcnYzUWxSbXFtSzBlWEUtT1JRTVBsazBjSWtpcGtKeGw3ek9QRnZzTE1wZTA5YUE0UHRaOWl4QUhvVHA0RjlRc0dSRER2VTk3amwtUHVhRDZHdlJENEdxSDgwT1ZQX3N3VVlBb09FY2YxNFFzR2E4RjV0VVhkSGFuVE1DZWNFdUNuVUMzNnUyVEtTWWoybUVKSGs2NGI1RmlMaVJSeGxnRGJpTllqVmlUbUFjc1lPZXdiMmRqRVFCcmU4Snp0TQ?oc=5) — 澳洲，2026-12-30T11:35
+- [Will oil prices go down? The EIA expects Brent at $85.00 in 2027 (−11.9%) and $75.00 by December 2027](https://news.google.com/rss/articles/CBMihAFBVV95cUxOR24zZlNrT2pWWnlTajZwYnp0RUJBbjhwWnJybDNHVl9jLXBvSlAxOHNoRW5wbjlzc0ZlcngzUUprcVFSb1ZzQmtnTWstSUNMUmp2cmRjeFJ2VEkxMlpaR0RwOVFDbjJxaGxjX3NsU3RnbzVibUJrUjUxZlFicXRrNzJ5MmY?oc=5) — globaloilshock.com，2026-12-30T11:22
 
 </details>
 
 ## 四、事件 → 价格传导推演（近24h主线 · 基于历史经验矩阵）
 
-### 4.1 原油：▲▲ 强烈看涨（24h态势 15.0；本3h边际 ▲+15）
-- **近24h主线驱动**：▲中东地缘冲突升级 / 霍尔木兹等能源通道受阻（强度5/5，8条证据）；▼美联储紧缩/美元走强（反向：降息弱美元）（强度2/5，1条证据）；▲红海/关键航道航运扰动与运费上涨（强度2/5，1条证据）
+### 4.1 原油：▲▲ 强烈看涨（24h态势 19.0；本3h边际 ▲+19）
+- **近24h主线驱动**：▲中东地缘冲突升级 / 霍尔木兹等能源通道受阻（强度5/5，4条证据）；▲寒潮 / 极端低温 / 提前入冬（强度1/5，1条证据）；▲红海/关键航道航运扰动与运费上涨（强度2/5，1条证据）
 - **传导逻辑**：海峡承担全球约20%海运石油，冲突直接造成实物断供+战争风险溢价；历史对照：2019 Abqaiq遇袭Brent单日涨约15%，2025-26本轮冲突Brent一度破百
-- **传导逻辑**：美元计价商品的金融属性：实际利率上行压制估值、抑制需求预期；原油金融属性最强
+- **传导逻辑**：馏分油/取暖油需求脉冲
 - **传导逻辑**：绕行拉长运距、收紧有效运力，VLCC运费上行直接抬升到岸成本
 - **时滞/持续性**：即时～数日，供给恢复前持续
-- **时滞/持续性**：数日～周度
+- **时滞/持续性**：天气周期
 - **时滞/持续性**：数周
 
-### 4.2 天然气：▲▲ 强烈看涨（24h态势 19.0；本3h边际 ▲+19）
-- **近24h主线驱动**：▲中东地缘冲突升级 / 霍尔木兹等能源通道受阻（强度4/5，8条证据）；▲欧洲储气偏低 / LNG现货争夺 / 冬季供应担忧（强度3/5，1条证据）；▼美联储紧缩/美元走强（反向：降息弱美元）（强度1/5，1条证据）；▲红海/关键航道航运扰动与运费上涨（强度2/5，1条证据）
+### 4.2 天然气：▲▲ 强烈看涨（24h态势 20.0；本3h边际 ▲+20）
+- **近24h主线驱动**：▲中东地缘冲突升级 / 霍尔木兹等能源通道受阻（强度4/5，4条证据）；▲寒潮 / 极端低温 / 提前入冬（强度3/5，1条证据）；▲红海/关键航道航运扰动与运费上涨（强度2/5，1条证据）
 - **传导逻辑**：卡塔尔LNG经霍尔木兹/阿曼湾外运，全球LNG约1/5经此；断供预期引发欧亚抢气，气价弹性通常大于油价（2022年危机TTF峰值超300欧/MWh）
-- **传导逻辑**：储气率是TTF季节性定价锚；低于五年均值时任何冷空气/LNG扰动都会被放大
-- **传导逻辑**：金融属性弱于原油，区域供需主导
+- **传导逻辑**：供暖负荷陡增，低库存时尤为剧烈（2021年初德州寒潮Henry Hub短暂暴涨）
 - **传导逻辑**：LNG船运费跳涨，欧亚到岸价承压
 - **时滞/持续性**：数日～数周
-- **时滞/持续性**：即时～冬季
-- **时滞/持续性**：数日
+- **时滞/持续性**：天气周期
+- **时滞/持续性**：数周
 
-### 4.3 煤炭：▲▲ 强烈看涨（24h态势 13.0；本3h边际 ▲+13）
-- **近24h主线驱动**：▲中东地缘冲突升级 / 霍尔木兹等能源通道受阻（强度3/5，8条证据）；▲欧洲储气偏低 / LNG现货争夺 / 冬季供应担忧（强度2/5，1条证据）；▼美联储紧缩/美元走强（反向：降息弱美元）（强度1/5，1条证据）；▲红海/关键航道航运扰动与运费上涨（强度1/5，1条证据）
+### 4.3 煤炭：▲▲ 强烈看涨（24h态势 14.0；本3h边际 ▲+14）
+- **近24h主线驱动**：▲中东地缘冲突升级 / 霍尔木兹等能源通道受阻（强度3/5，4条证据）；▲寒潮 / 极端低温 / 提前入冬（强度2/5，1条证据）；▲红海/关键航道航运扰动与运费上涨（强度1/5，1条证据）
 - **传导逻辑**：高气价触发'气煤切换'，日韩印欧增购现货煤；能源板块风险溢价与海运费同步抬升
-- **传导逻辑**：气价过高时电厂切换燃煤
-- **传导逻辑**：美元通道+风险偏好
+- **传导逻辑**：火电采暖负荷提升
 - **传导逻辑**：海运煤运费通道
 - **时滞/持续性**：数周
-- **时滞/持续性**：数日
+- **时滞/持续性**：天气周期
 - **结构注记**：国内看'三西'安监与秦港库存，进口看印尼 HBA/RKAB 与纽卡斯尔；长协煤（'三锁'定价）与现货价差决定电厂采购节奏。
 
 ### 4.4 电力：▲▲ 强烈看涨（24h态势 15.0；本3h边际 ▲+15）
-- **近24h主线驱动**：▲中东地缘冲突升级 / 霍尔木兹等能源通道受阻（强度3/5，8条证据）；▲欧洲储气偏低 / LNG现货争夺 / 冬季供应担忧（强度3/5，1条证据）
+- **近24h主线驱动**：▲中东地缘冲突升级 / 霍尔木兹等能源通道受阻（强度3/5，4条证据）；▲寒潮 / 极端低温 / 提前入冬（强度3/5，1条证据）
 - **传导逻辑**：欧洲电价边际机组为气电，气价几乎完全传导至批发电价（2021-22 TTF与法德基荷电价同步创纪录）；中国电价受长协与政府调控，短期波动钝化，但燃料预期影响后续长协谈判
-- **传导逻辑**：气电为欧洲边际定价电源，TTF→批发电价传导系数接近1:1（按热值换算）
+- **传导逻辑**：采暖电力负荷与气价双重抬升批发电价
 - **时滞/持续性**：数周～月度（欧洲）；国内钝化
-- **时滞/持续性**：即时～冬季
+- **时滞/持续性**：即时
 - **中国市场注记**：国内电量电价受中长期合约、容量电价与政府调控平滑，对国际油气短期冲击钝化；成本压力主要通过次年长协谈判与沿海现货报价体现。结构性看，现货扩围+负价下限调整使**峰谷价差双向放大**，不能只看日均价。
 - **欧洲市场注记**：气电为边际定价机组，TTF→批发电价近似完全传导；电价冬季合约对储气率与寒潮高度敏感。
 
 ## 五、国内电价专项推演 · 事件 / 油价 / 气价 / 煤价 → 中国电价
 
-**国内现货电价成本压力指数：65/100（上行压力强）**
+**国内现货电价成本压力指数：72/100（上行压力强）**
 
 国内电价以煤为锚：当前秦港Q5500约 1126 元/吨（高位破千·政策保供警戒区），较长协锚 700 元高 426 元，边际煤机燃料成本端压力约 13 分/千瓦时；经长协煤（约80%）对冲后，综合上网电量成本压力约 2.6 分/千瓦时。国际油价对国内电价几乎无直接影响，国际气价主要推沿海尖峰。
 
 ### 5.1 三种能源对国内电价的传导权重
 
-- **原油（几乎不传导）**：Brent 88.9 美元/桶，油电仅占发电约 0.1%。中国石油发电占比≈0，国际油价不直接进入上网电价；主要通过运输/化工成本与输入性 PPI 间接影响，且成品油由发改委调价机制平滑。对国内电价的直接影响可忽略，仅作为宏观通胀与情绪变量。
+- **原油（几乎不传导）**：Brent 88.08 美元/桶，油电仅占发电约 0.1%。中国石油发电占比≈0，国际油价不直接进入上网电价；主要通过运输/化工成本与输入性 PPI 间接影响，且成品油由发改委调价机制平滑。对国内电价的直接影响可忽略，仅作为宏观通胀与情绪变量。
 - **天然气（沿海尖峰）**：TTF 待报（HH 3.08 美元/百万英热），气电占发电约 3.5%、气耗约 0.19 m³/度。国际气价高位，沿海 LNG 现货电厂与顶峰气电变动成本抬升，在晚高峰/紧张时段推高尖峰电价；但气电电量占比仅约3.5%且非沿海省份以长协气/保供气为主，对全国综合电价影响有限。 敏感度：气价每涨 1 元/方，气电度电燃料成本约 +19 分。
-- **煤炭（定价主体）**：秦港Q5500 1126.0 元/吨 （2026-12-29·当期）（高位破千·政策保供警戒区），煤电占发电约 59%、度电煤耗约 300 克。国内电价以煤为锚，但约 80% 电煤走长协，现货煤波动被大幅对冲；进口煤（约 9%、集中沿海）与国际煤价（纽卡斯尔 158.35）主要影响边际与情绪。
+- **煤炭（定价主体）**：秦港Q5500 1126.0 元/吨 （2026-12-29·当期）（高位破千·政策保供警戒区），煤电占发电约 59%、度电煤耗约 300 克。国内电价以煤为锚，但约 80% 电煤走长协，现货煤波动被大幅对冲；进口煤（约 9%、集中沿海）与国际煤价（纽卡斯尔 158.2）主要影响边际与情绪。
 
 ### 5.2 煤价 → 度电燃料成本测算（行业经验参数）
 
@@ -169,7 +162,7 @@
 
 ## 七、运行信息与免责声明
 
-- 抓取条目：新增 44 / 近24h去重后 100；未命中主题 26 条（作为资讯留存，不进入评分）
+- 抓取条目：新增 45 / 近24h去重后 97；未命中主题 31 条（作为资讯留存，不进入评分）
 - 数据源：Google News RSS（12 组关键词，中英文）、公开 RSS 5 个、CNBC 行情（Yahoo 备用）
 - 本次失败源（3，已自动跳过，不影响其余源）：`feed:EIA Today in Energy HTTPError`, `feed:The Guardian Energy HTTPError`, `live_spot:eu_power ReadTimeout`
 - **免责声明**：本报告由监控程序基于公开信息与预设的历史传导规则自动生成，仅供交易研究参考，不构成任何投资建议。规则方向为历史经验的统计性概括，单次事件的实际价格反应受仓位、预期差、政策干预与流动性影响，可能与历史规律偏离，请结合实时盘口独立决策。
