@@ -6,7 +6,7 @@
     "value": 158.6,
     "evidence": "纽卡斯尔动力煤(国际现货)自动取数（Trading Economics）",
     "source": "Trading Economics",
-    "published": "2026-12-31T14:28+08:00",
+    "published": "2027-01-01T01:16+08:00",
     "link": "https://tradingeconomics.com/commodity/coal"
   },
   "eu_power": {
@@ -24,9 +24,9 @@
     "name": "秦皇岛/环渤海动力煤现货 Q5500",
     "unit": "元/吨",
     "value": 1129.0,
-    "evidence": "CCTD环渤海现货5500 1129 元/吨（12-30，环比 0.3%）",
+    "evidence": "CCTD环渤海现货5500 1129 元/吨（12-31，环比 0.0%）",
     "source": "CCTD中国煤炭市场网",
-    "published": "2026-12-30T12:00",
+    "published": "2026-12-31T12:00",
     "link": "https://www.cctd.com.cn/"
   },
   "cctd_mix5500": {
