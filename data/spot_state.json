@@ -3,10 +3,10 @@
     "id": "newcastle",
     "name": "纽卡斯尔动力煤(国际现货)",
     "unit": "美元/吨",
-    "value": 158.6,
+    "value": 158.85,
     "evidence": "纽卡斯尔动力煤(国际现货)自动取数（Trading Economics）",
     "source": "Trading Economics",
-    "published": "2027-01-01T07:40+08:00",
+    "published": "2027-01-01T15:00+08:00",
     "link": "https://tradingeconomics.com/commodity/coal"
   },
   "eu_power": {
@@ -37,6 +37,16 @@
     "evidence": "CCTD综合交易5500 794 元/吨（12-25，环比 1.15%）",
     "source": "CCTD中国煤炭市场网",
     "published": "2026-12-25T12:00",
+    "link": "https://www.cctd.com.cn/"
+  },
+  "cctd_term5500": {
+    "id": "cctd_term5500",
+    "name": "CCTD年度长协价 5500",
+    "unit": "元/吨",
+    "value": 737.0,
+    "evidence": "CCTD年度长协5500 737 元/吨（01-01，环比 1.24%）",
+    "source": "CCTD中国煤炭市场网",
+    "published": "2027-01-01T12:00",
     "link": "https://www.cctd.com.cn/"
   }
 }
