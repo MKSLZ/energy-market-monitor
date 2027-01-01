@@ -1,15 +1,15 @@
-# 能源电力市场监控日报（第 336 期）
+# 能源电力市场监控日报（第 337 期）
 
-> 生成时间：2027-01-01 14:58（北京/UTC+8）　|　监控周期：每 3 小时　|　本3h新增：37 条、命中 6 主题　|　近24h事件：89 条、命中 5 主题
+> 生成时间：2027-01-02 01:28（北京/UTC+8）　|　监控周期：每 3 小时　|　本3h新增：1 条、命中 0 主题　|　近24h事件：2 条、命中 0 主题
 
 ## 一、四品种影响速览（主分=近24h市场态势，末列=本3h边际）
 
 | 品种 | 方向信号 | 24h态势分 | 近24h利多/利空 | 本3h边际 | 核心驱动（Top） |
 |---|---|---|---|---|---|
-| 原油 | ▲▲ 强烈看涨 | 17.0 | 6 / 0 | ▲ +17 | 中东地缘冲突升级 / 霍尔木兹等能源通道受阻 |
-| 天然气 | ▲▲ 强烈看涨 | 14.0 | 6 / 0 | ▲ +14 | 中东地缘冲突升级 / 霍尔木兹等能源通道受阻 |
-| 煤炭 | ▲ 偏强 | 10.0 | 6 / 0 | ▲ +10 | 中东地缘冲突升级 / 霍尔木兹等能源通道受阻 |
-| 电力 | ▲ 偏强 | 9.0 | 4 / 0 | ▲ +9 | 中东地缘冲突升级 / 霍尔木兹等能源通道受阻 |
+| 原油 | — 中性（多空交织） | 0.0 | 0 / 0 | 无新增驱动 | — |
+| 天然气 | — 中性（多空交织） | 0.0 | 0 / 0 | 无新增驱动 | — |
+| 煤炭 | — 中性（多空交织） | 0.0 | 0 / 0 | 无新增驱动 | — |
+| 电力 | — 中性（多空交织） | 0.0 | 0 / 0 | 无新增驱动 | — |
 
 > 24h态势分=Σ(主题权重×历史影响强度×方向)，同一因子只计一次，基于近24小时滚动事件，反映当前市场压力与集中度；本3h边际仅计最新3小时新增。均非价格预测点位。
 
@@ -31,75 +31,44 @@
 | 秦皇岛/环渤海动力煤现货 Q5500 | 1129.0 | 元/吨 | CCTD中国煤炭市场网：CCTD环渤海现货5500 1129 元/吨（12-31，环比 0. | 2026-12-31T12:00 |
 | CCTD秦皇岛综合交易价 5500K | 794.0 | 元/吨 | CCTD中国煤炭市场网：CCTD综合交易5500 794 元/吨（12-25，环比 1.15 | 2026-12-25T12:00 |
 | CCTD年度长协价 5500 | 737.0 | 元/吨 | CCTD中国煤炭市场网：CCTD年度长协5500 737 元/吨（01-01，环比 1.24 | 2027-01-01T12:00 |
-| 纽卡斯尔动力煤(国际现货) | 158.85 | 美元/吨 | Trading Economics：纽卡斯尔动力煤(国际现货)自动取数（Trading Economic | 2027-01-01T15:00 |
+| 纽卡斯尔动力煤(国际现货) | 158.85 | 美元/吨 | Trading Economics：纽卡斯尔动力煤(国际现货)自动取数（Trading Economic | 2027-01-02T01:42 |
 
 ## 三、近24小时重大事件（按影响因子分组，**[NEW·3h]** 为本3小时新增）
 
-### 3.1 中东地缘冲突升级 / 霍尔木兹等能源通道受阻　【地缘政治｜近24h对商品利多 4 条 / 利空 0 条，其中本3h新增 4】
-- ▲ **[NEW·3h]** [伊朗多地跨年夜传出爆炸声 油价反应平淡](https://news.google.com/rss/articles/CBMicEFVX3lxTE1obEtwM1BwYjNFYXhQMGkybEhWaUZacnBFVjhhb2w1LVZ0WHZtNm9GT29na0FXQU0zemtoSk8yWE9mSDZTbi1IME5aZEVHak0xa0dUR0tCM0xmYXFHWWF3ekxjTHM4cG1nZG9OR2VrRG0?oc=5) — 中华军事，2027-01-01T13:15
-- ▲ **[NEW·3h]** [地缘火药桶再度引爆，国际油价创五年最大年度涨幅，美伊对抗与红海雷区或成2027年最大黑天鹅](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0aVNmTE8wLTVNMXhlZTBJMVBTLUN2UEpZX1o2RzZ4X2NFNjZmTGhnRUF4M1pfeENVTUVPUjB5bnZUOEJ3VW1qRDNPaW9wc2hw?oc=5) — 富途牛牛，2027-01-01T10:55
-- ▲ **[NEW·3h]** [特朗普考虑对伊朗发动新一轮打击,德黑兰称](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmNsTHl0NnFyZ3pndENGckdIM210RTVid0VWeG11TG56NkZuWlhzTEpYVGxEczBvWnkwRjhZUW1CTnpPdXJ1NFA4VlhNdVR2M2VYUzVmV3FoSjJHZ3hIOUo0VXNVOHN6MGk3SDVaY0pGWDkzeTJkenRwbmVWa0FENFdUdEhjS3V2bmVVSk9KLTZId1IzZzNJYVBKNEJpeHVzMFJGZU9Oaw?oc=5) — CEO Economy，2027-01-01T08:58
-- ▲ **[NEW·3h]** [Oil prices jump 7% as Trump considers fresh strikes on Iran](https://news.google.com/rss/articles/CBMiX0FVX3lxTE56WFBRR1RHMnZwX19UZERRWEVQTFVpRzB5d2tXbURucFFoNmM3UmdFR2VqVmZCTndtNHg0d1VybThxVUpCS0ZXT083YTB5R3FhU0d5djh3T1MtdDRqNmpZ?oc=5) — Nation Thailand，2027-01-01T08:25
-
-### 3.2 红海/关键航道航运扰动与运费上涨　【地缘政治｜近24h对商品利多 2 条 / 利空 0 条，其中本3h新增 2】
-- ▲ **[NEW·3h]** [地缘火药桶再度引爆，国际油价创五年最大年度涨幅，美伊对抗与红海雷区或成2027年最大黑天鹅](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0aVNmTE8wLTVNMXhlZTBJMVBTLUN2UEpZX1o2RzZ4X2NFNjZmTGhnRUF4M1pfeENVTUVPUjB5bnZUOEJ3VW1qRDNPaW9wc2hw?oc=5) — 富途牛牛，2027-01-01T10:55
-- ▲ **[NEW·3h]** [上海航交所：原油运价延续反弹财经新闻Financial News](https://news.google.com/rss/articles/CBMihAFBVV95cUxObW4tT195alJPcXk0YmN2QTUtQlVkWUpySHdkeXVQcEJMSk5HLVRJdFNUdFdjUVdJWVNsR0N4TFd5N2ZoWDVDb25TRG0xdHRUUTR3djhQOVFONzlLZVk0ZFl2VFVrWGY1V1ExbUtPemtEOTlsb09FaE43TWh3MC1HaDJlQ1c?oc=5) — AASTOCKS.com，2027-01-01T09:52
-
+_近24小时监控到的资讯未命中核心影响因子，多为噪声/价格复述；行情与国内电价板块仍在更新。_
 <details><summary>本3小时其他新增资讯（点击展开）</summary>
 
-- [Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0dLeTFGY3h3LTNUUnBYNU9vVDVHZU1PLV83ZDFIQzFDR24xWnlWVEJScF9YOWNsaG4xbjJqWE9vQVVPclNiOHh0UEZWLVFSZDRjamd2WVVwMEVRaEtfM0tudlBkMGxURXhGbmFKaEFDbVNNc3dIZG5mU1BkWE5DUlpIbjU5enNKOUptNldBU2MtNkdlM0Y3YmVrblFBTEc0Y1p1QnhhZkE4cUlK?oc=5) — Carbon Brief，2027-01-01T14:11
-- [欧盟正式停止进口俄天然气](https://news.google.com/rss/articles/CBMieEFVX3lxTFBUUDRiYnlVU1FiTmxfQmxheVF2czZuSTdqS3hwcjFEd3ZiVzNuUFcwdnFwQTFzQVFuZ0FFRFZyd2otVVYtVFFmWXhTY0l4QTRROTNLT2MzQjJsUVUxT1puLUlYVGNaZUJtYWdyaXFSVnhjNzloUV9ybQ?oc=5) — 马来西亚东方日报，2027-01-01T13:55
-- [大通G10价格与选购指南：10.8万起，汽油柴油天然气怎么选](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aU3VCSElFbHNkVjlhQUw2ODRHSVNrZEp5dVZ5d05pZmNUYzdHSm40UGQwU1p5MUJ5bHZHcXVlREtyTFBzSllJQUp0WUkzQUZNdnl3Y1NOckxhT2ZSWThz?oc=5) — 新浪网，2027-01-01T13:54
-- [伊朗多地跨年夜传出爆炸声 油价反应平淡](https://news.google.com/rss/articles/CBMicEFVX3lxTE1obEtwM1BwYjNFYXhQMGkybEhWaUZacnBFVjhhb2w1LVZ0WHZtNm9GT29na0FXQU0zemtoSk8yWE9mSDZTbi1IME5aZEVHak0xa0dUR0tCM0xmYXFHWWF3ekxjTHM4cG1nZG9OR2VrRG0?oc=5) — 中华军事，2027-01-01T13:15
-- [$250 Is the New $150: Revisiting the Long-Term Incentive Price for Metallurgical Coal](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXh5V0ZhVkkzSzlJaGZ3WktsWlZfcDA3aUVLZ1NzMkx4Tm1zVjh3TTJkaHZKMDZJMU1Qc0RwaVI4Sm0xUTZVZkpVeVZUT0hHdkhTZGRfbXNnWkJodDViQjlrN0NyNXN6bUlYNUQ2VU5GZDF6bmVJTVJveVRhY0xVSV9kV090Q1pPOE4zWWQ1dzR2clpEVmtpazh6QkdNOWZ1cjYxODNaeS1DNWRHSDJCVg?oc=5) — The Coal Trader，2027-01-01T12:23
-- [全球运行压力最高大型环道式天然气流量标准装置落户新疆](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hRWJLWmNGRFdJdUd5NXJCRkxDZjNYME1UdUFXbGlwdlhxa1JRRnQwX1RkTWh6ZHg2elNkanlMOTRoRE1CS3UwaUpxMGozOVNaMm42MnVZckQ2TFFCN3ZxVGZB?oc=5) — 证券之星，2027-01-01T12:14
-- [油价调整最新通知](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwTHlIMmNoblM2U2ZVS1hYeVEydkw5Z2xUZGZ1THNrTDdvOHlBT3E0dWJ3eDVzOVUwY09FQnRnb3p5RUxMWFQtenVEYm9lV1JGVTBhMGsyc2xkeVhUcFJiQQ?oc=5) — ThePaper.cn，2027-01-01T11:33
-- [欧盟正式停止从俄罗斯进口液化天然气](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMEM1LVJrNU1FZTEzdXVsVW43b3lZRWI2ZGRuZVBzbkQtSE41eFVNVnBqbzVHenZ0SDdUa0NSN2hubV9YaDM3bWxRRTVKZGRaUUQyTHh6dDRBS1FUS2F2Z0drMG13QXQwYm9OMnZ2OUtzdE80c0JtVkZTSFo0TXJFYU5vbDlmN24zdjdISTVRN01JU01YczM0LUluSmM0RmI4RnJR?oc=5) — RTHK，2027-01-01T11:00
-- [中哈共推BBS天然气管道二线](https://news.google.com/rss/articles/CBMiVEFVX3lxTE94ak1pdnljVjNTRC1PY3B1SEFHR0dVRGNDSUZQR1JBT0tqU0RSb0VPdjVQbUxIM0FOQ3FUUnhLSWRkZjFJTFFiS2RvT3AwdndSX1FsNg?oc=5) — 见道网，2027-01-01T10:56
-- [地缘火药桶再度引爆，国际油价创五年最大年度涨幅，美伊对抗与红海雷区或成2027年最大黑天鹅](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0aVNmTE8wLTVNMXhlZTBJMVBTLUN2UEpZX1o2RzZ4X2NFNjZmTGhnRUF4M1pfeENVTUVPUjB5bnZUOEJ3VW1qRDNPaW9wc2hw?oc=5) — 富途牛牛，2027-01-01T10:55
+- [Energy bills rise for millions as price cap jumps by 26%](https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss) — BBC Business，2027-01-01T18:43
 
 </details>
 
 ## 四、事件 → 价格传导推演（近24h主线 · 基于历史经验矩阵）
 
-### 4.1 原油：▲▲ 强烈看涨（24h态势 17.0；本3h边际 ▲+17）
-- **近24h主线驱动**：▲中东地缘冲突升级 / 霍尔木兹等能源通道受阻（强度5/5，4条证据）；▲红海/关键航道航运扰动与运费上涨（强度2/5，2条证据）
-- **传导逻辑**：海峡承担全球约20%海运石油，冲突直接造成实物断供+战争风险溢价；历史对照：2019 Abqaiq遇袭Brent单日涨约15%，2025-26本轮冲突Brent一度破百
-- **传导逻辑**：绕行拉长运距、收紧有效运力，VLCC运费上行直接抬升到岸成本
-- **时滞/持续性**：即时～数日，供给恢复前持续
-- **时滞/持续性**：数周
+### 4.1 原油：— 中性（多空交织）（24h态势 0.0；本3h无新增驱动）
+- **近24h主线驱动**：无显著主导因子，价格沿存量主线（地缘溢价、季节性与政策预期）运行。
 
-### 4.2 天然气：▲▲ 强烈看涨（24h态势 14.0；本3h边际 ▲+14）
-- **近24h主线驱动**：▲中东地缘冲突升级 / 霍尔木兹等能源通道受阻（强度4/5，4条证据）；▲红海/关键航道航运扰动与运费上涨（强度2/5，2条证据）
-- **传导逻辑**：卡塔尔LNG经霍尔木兹/阿曼湾外运，全球LNG约1/5经此；断供预期引发欧亚抢气，气价弹性通常大于油价（2022年危机TTF峰值超300欧/MWh）
-- **传导逻辑**：LNG船运费跳涨，欧亚到岸价承压
-- **时滞/持续性**：数日～数周
-- **时滞/持续性**：数周
+### 4.2 天然气：— 中性（多空交织）（24h态势 0.0；本3h无新增驱动）
+- **近24h主线驱动**：无显著主导因子，价格沿存量主线（地缘溢价、季节性与政策预期）运行。
 
-### 4.3 煤炭：▲ 偏强（24h态势 10.0；本3h边际 ▲+10）
-- **近24h主线驱动**：▲中东地缘冲突升级 / 霍尔木兹等能源通道受阻（强度3/5，4条证据）；▲红海/关键航道航运扰动与运费上涨（强度1/5，2条证据）
-- **传导逻辑**：高气价触发'气煤切换'，日韩印欧增购现货煤；能源板块风险溢价与海运费同步抬升
-- **传导逻辑**：海运煤运费通道
-- **时滞/持续性**：数周
+### 4.3 煤炭：— 中性（多空交织）（24h态势 0.0；本3h无新增驱动）
+- **近24h主线驱动**：无显著主导因子，价格沿存量主线（地缘溢价、季节性与政策预期）运行。
 - **结构注记**：国内看'三西'安监与秦港库存，进口看印尼 HBA/RKAB 与纽卡斯尔；长协煤（'三锁'定价）与现货价差决定电厂采购节奏。
 
-### 4.4 电力：▲ 偏强（24h态势 9.0；本3h边际 ▲+9）
-- **近24h主线驱动**：▲中东地缘冲突升级 / 霍尔木兹等能源通道受阻（强度3/5，4条证据）
-- **传导逻辑**：欧洲电价边际机组为气电，气价几乎完全传导至批发电价（2021-22 TTF与法德基荷电价同步创纪录）；中国电价受长协与政府调控，短期波动钝化，但燃料预期影响后续长协谈判
-- **时滞/持续性**：数周～月度（欧洲）；国内钝化
+### 4.4 电力：— 中性（多空交织）（24h态势 0.0；本3h无新增驱动）
+- **近24h主线驱动**：无显著主导因子，价格沿存量主线（地缘溢价、季节性与政策预期）运行。
 - **中国市场注记**：国内电量电价受中长期合约、容量电价与政府调控平滑，对国际油气短期冲击钝化；成本压力主要通过次年长协谈判与沿海现货报价体现。结构性看，现货扩围+负价下限调整使**峰谷价差双向放大**，不能只看日均价。
 - **欧洲市场注记**：气电为边际定价机组，TTF→批发电价近似完全传导；电价冬季合约对储气率与寒潮高度敏感。
 
 ## 五、国内电价专项推演 · 事件 / 油价 / 气价 / 煤价 → 中国电价
 
-**国内现货电价成本压力指数：65/100（上行压力强）**
+**国内现货电价成本压力指数：55/100（温和上行）**
 
 国内电价以煤为锚：当前秦港Q5500约 1129 元/吨（高位破千·政策保供警戒区），较长协锚 700 元高 429 元，边际煤机燃料成本端压力约 13 分/千瓦时；经长协煤（约80%）对冲后，综合上网电量成本压力约 2.6 分/千瓦时。国际油价对国内电价几乎无直接影响，国际气价主要推沿海尖峰。
 
 ### 5.1 三种能源对国内电价的传导权重
 
 - **原油（几乎不传导）**：Brent 90.15 美元/桶，油电仅占发电约 0.1%。中国石油发电占比≈0，国际油价不直接进入上网电价；主要通过运输/化工成本与输入性 PPI 间接影响，且成品油由发改委调价机制平滑。对国内电价的直接影响可忽略，仅作为宏观通胀与情绪变量。
-- **天然气（沿海尖峰）**：TTF 待报（HH 2.697 美元/百万英热），气电占发电约 3.5%、气耗约 0.19 m³/度。国际气价高位，沿海 LNG 现货电厂与顶峰气电变动成本抬升，在晚高峰/紧张时段推高尖峰电价；但气电电量占比仅约3.5%且非沿海省份以长协气/保供气为主，对全国综合电价影响有限。 敏感度：气价每涨 1 元/方，气电度电燃料成本约 +19 分。
+- **天然气（沿海尖峰）**：TTF 待报（HH 2.697 美元/百万英热），气电占发电约 3.5%、气耗约 0.19 m³/度。国际气价温和，沿海气电尖峰成本无显著额外推力。 敏感度：气价每涨 1 元/方，气电度电燃料成本约 +19 分。
 - **煤炭（定价主体）**：秦港Q5500 1129.0 元/吨 （2026-12-31·当期）（高位破千·政策保供警戒区），煤电占发电约 59%、度电煤耗约 300 克。国内电价以煤为锚，但约 80% 电煤走长协，现货煤波动被大幅对冲；进口煤（约 9%、集中沿海）与国际煤价（纽卡斯尔 158.85）主要影响边际与情绪。
 
 ### 5.2 煤价 → 度电燃料成本测算（行业经验参数）
@@ -139,9 +108,8 @@
 
 **情景推演（未来 3 小时～3 个交易日）**
 
-- **基准情景**：中东局势维持紧张但未进一步断航 → 油价维持地缘溢价、高位震荡；TTF/欧洲电价易涨难跌；亚太煤价受气煤切换支撑，国内现货煤价随产地约束与补库延续偏强，电价情绪面向暖。
-- **上行情景**：霍尔木兹通航进一步受阻或冲突外溢（袭击升级、制裁加码）→ 油气跳涨，煤炭被动跟涨，欧洲冬季电价与国内次年长协预期同步上修。
-- **下行情景**：停火/复航/谈判进展、OPEC+放量或战略储备投放 → 风险溢价快速回吐，气价弹性大于油价，高价煤回落，现货电价情绪转弱。
+- **基准情景**：无单一主导冲击，市场按库存/天气/宏观数据交易；当前边际最强品种为**原油**（中性（多空交织））。
+- **上下行风险**：关注库存周度数据、美联储表态与主要经济体需求预期修正带来的再定价。
 
 **关注日历**
 
@@ -152,7 +120,7 @@
 
 ## 七、运行信息与免责声明
 
-- 抓取条目：新增 37 / 近24h去重后 89；未命中主题 31 条（作为资讯留存，不进入评分）
+- 抓取条目：新增 1 / 近24h去重后 2；未命中主题 2 条（作为资讯留存，不进入评分）
 - 数据源：Google News RSS（12 组关键词，中英文）、公开 RSS 5 个、CNBC 行情（Yahoo 备用）
-- 本次失败源（3，已自动跳过，不影响其余源）：`feed:EIA Today in Energy HTTPError`, `feed:The Guardian Energy HTTPError`, `live_spot:eu_power ReadTimeout`
+- 本次失败源（23，已自动跳过，不影响其余源）：`google:原油 OR 油价 OR OPEC OR 布伦特 HTTPError`, `bing:原油 OR 油价 OR OPEC OR 布伦特 RuntimeError`, `google:天然气 OR LNG OR TTF OR 储气 HTTPError`, `bing:天然气 OR LNG OR TTF OR 储气 RuntimeError`, `google:动力煤 OR 煤价 OR 秦皇岛 OR 印尼煤 HTTPError`, `bing:动力煤 OR 煤价 OR 秦皇岛 OR 印尼煤 RuntimeError`, `google:电力现货 日前 实时 出清价 OR 代理购电 OR 容量电价 HTTPError`, `bing:电力现货 日前 实时 出清价 OR 代理购电 OR 容量电价 RuntimeError`, `google:年度长协 电价 成交 OR 电力中长期 交易 上浮 OR 工商业 电价 HTTPError`, `bing:年度长协 电价 成交 OR 电力中长期 交易 上浮 OR 工商业 电价 RuntimeError`, `google:CECI 电煤价格指数 OR 长协煤 兑现 OR 电厂 日耗 库存 OR 来水 水电 HTTPError`, `bing:CECI 电煤价格指数 OR 长协煤 兑现 OR 电厂 日耗 库存 OR 来水 水电 RuntimeError`
 - **免责声明**：本报告由监控程序基于公开信息与预设的历史传导规则自动生成，仅供交易研究参考，不构成任何投资建议。规则方向为历史经验的统计性概括，单次事件的实际价格反应受仓位、预期差、政策干预与流动性影响，可能与历史规律偏离，请结合实时盘口独立决策。
